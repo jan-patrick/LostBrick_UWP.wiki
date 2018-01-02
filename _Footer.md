@@ -1,0 +1,2 @@
+<a href="https://www.microsoft.com/store/apps/9PP0X5KTJXBC?ocid=badge"><img src="https://assets.windowsphone.com/85864462-9c82-451e-9355-a3d5f874397a/English_get-it-from-MS_InvariantCulture_Default.png" width=100 alt="Get it from Microsoft Store for Windows 10 Desktop" /></a>
+<p>Some shortcuts might not be supported in earlier versions of the game.</p>
